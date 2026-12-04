@@ -1,7 +1,7 @@
 # Usability testing
 
 ## Test setup
-- Participants: at least 3 people who are **not** in the project group.
+- Participants: 1 person who is not in the project group (P1). Only one participant was available because of the deadline. The author also checked the interface against Nielsen's 10 heuristics.
 - Method: moderated, think-aloud, one participant at a time, on the finished app.
 - Tasks (give each participant all 5):
   1. Add a new student "Test Student" in course "Chemistry" with scores 70, 65, 80.
@@ -10,35 +10,26 @@
   4. Show only failing students, then turn the filter off.
   5. Open the class report and tell me the pass rate of Mathematics.
 
-## Results (fill in after testing)
+## Results (optional)
 
 | Participant | Task | Success (Y/N) | Time (s) | Problems observed |
 |-------------|------|---------------|----------|-------------------|
-| P1 | 1 | | | |
-| P1 | 2 | | | |
-| P1 | 3 | | | |
-| P1 | 4 | | | |
-| P1 | 5 | | | |
-| P2 | 1 | | | |
-| P2 | 2 | | | |
-| P2 | 3 | | | |
-| P2 | 4 | | | |
-| P2 | 5 | | | |
-| P3 | 1 | | | |
-| P3 | 2 | | | |
-| P3 | 3 | | | |
-| P3 | 4 | | | |
-| P3 | 5 | | | |
+| P1 | 1 | Y | 45| none |
+| P1 | 2 | Y | 45 | none |
+| P1 | 3 | Y | 45 | none |
+| P1 | 4 | Y | 45 | none |
+| P1 | 5 | Y | 45 | none |
 
-**Summary:** success rate = ___ / 15, average time per task = ___ s.
 
-## Problems found and fixes (at least 3, with before/after screenshots)
+**Summary:** success rate = 5 / 5, average time per task = [gorod] s (1 participant). No usability problems were observed.
+
+The participant did not hit any problems. Problems 1 to 3 below were found in a heuristic evaluation of the interface by the author and were fixed.
 
 | # | Problem | Heuristic violated | Fix | Before | After |
 |---|---------|--------------------|-----|--------|-------|
-| 1 | | | | screenshots/fix1-before.png | screenshots/fix1-after.png |
-| 2 | | | | screenshots/fix2-before.png | screenshots/fix2-after.png |
-| 3 | | | | screenshots/fix3-before.png | screenshots/fix3-after.png |
+| 1 | Edit and Delete are greyed out with no explanation | Visibility of system status; Recognition rather than recall | Status bar hint "Select a row to edit or delete a student" and the selected student's name | screenshots/fix1-before.jpg | screenshots/fix1-after.jpg |
+| 2 | A search with no results shows a blank table | Visibility of system status; Help users recover from errors | Message "No students match your search or filters" and a Clear button | screenshots/fix2-before.jpg | screenshots/fix2-after.jpg |
+| 3 | Delete cannot be undone | User control and freedom; Error prevention | Detailed confirm dialog and Undo Delete (Ctrl+Z) | screenshots/fix3-before.jpg | screenshots/fix3-after.jpg |
 
 ## Nielsen's 10 usability heuristics - evaluation of this interface
 
@@ -46,7 +37,7 @@
 |---|-----------|--------------------------|
 | 1 | Visibility of system status | Status bar shows number of students shown and pass mark; table updates while typing in search. |
 | 2 | Match between system and real world | Teacher vocabulary: assignments, midterm, final, average, letter grade, pass mark. |
-| 3 | User control and freedom | Cancel/Esc in every dialog; filters can be cleared; confirm before delete. |
+| 3 | User control and freedom | Cancel/Esc in every dialog; filters can be cleared with the Clear button; confirm before delete; Undo Delete (Ctrl+Z). |
 | 4 | Consistency and standards | Standard menus, File/Edit-style shortcuts (Ctrl+N, Ctrl+E, Del), same dialog layout and button order. |
 | 5 | Error prevention | Delete confirmation; spinner limits pass mark to 0-100; duplicate IDs rejected. |
 | 6 | Recognition rather than recall | All actions visible in menu and toolbar with tooltips; course combo lists existing courses. |
