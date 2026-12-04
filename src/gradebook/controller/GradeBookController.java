@@ -135,6 +135,14 @@ public class GradeBookController {
         model.save();
     }
 
+    /** Puts a deleted student back. Returns false if the ID is already used again. */
+    public boolean restore(Student s) throws IOException {
+        if (model.findById(s.getId()) != null) return false;
+        model.add(s);
+        model.save();
+        return true;
+    }
+
     public void exportTo(File file) throws IOException {
         model.writeTo(file);
     }
