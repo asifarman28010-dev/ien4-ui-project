@@ -73,4 +73,4 @@ _To be completed after testing: 3 participants, 5 tasks each, success rate, aver
 - Letter-grade boundaries (90/80/70/60) are fixed in code.
 
 ## Demo video
-_Add the link to the 3-5 minute screen recording here._
+[watch the demo video] (https://drive.google.com/file/d/1Btmbqx6pWENEnsNnQ-5JjYJnXHEShYv4/view?usp=sharing)
