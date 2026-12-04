@@ -14,13 +14,14 @@ Built for the UI design course project (requirements, design, prototype, impleme
 - Input validation with error messages next to the field
 - Data saved automatically in `data/students.csv`
 - Export to CSV with a file chooser
-
+Undo for the last deleted student ( Ctrl+Z )
 ## Keyboard shortcuts
 | Action | Shortcut |
 |--------|----------|
 | Add student | Ctrl+N |
 | Edit selected | Ctrl+E (or double-click) |
 | Delete selected | Del |
+|Undo delete | Ctrl+Z |
 | Search | Ctrl+F |
 | Class report | Ctrl+R |
 | Settings | Ctrl+, |
@@ -63,14 +64,13 @@ The view classes contain only Swing code; validation and logic are in the contro
 See [docs/requirements.md](docs/requirements.md) for the full list of 12 stories and the personas.
 
 ## Usability test summary
-_To be completed after testing: 3 participants, 5 tasks each, success rate, average time, main problems and the 3 fixes
-(see docs/usability-testing.md)._
-
+The app was tested with 1 participant outside the group (5 tasks, all completed successfully, no problems observed). The interface was also checked against Nielsen's 10 heuristics. Three problems were found in that evaluation (unclear greyed-out buttons, blank table on empty search, no undo for delete) and fixed. Details and before/after screenshots are in docs/usability-testing.md and docs/screenshots.
 ## Known issues
-- No undo after deleting a student.
+- Undo only brings back the last deleted student.
 - Export only writes CSV; there is no import.
 - Data is a single local file, so the app is single-user.
 - Letter-grade boundaries (90/80/70/60) are fixed in code.
 
 ## Demo video
-[watch the demo video] (https://drive.google.com/file/d/1Btmbqx6pWENEnsNnQ-5JjYJnXHEShYv4/view?usp=sharing)
+- [Demo video 1],(https://drive.google.com/file/d/1Btmbqx6pWENEnsNnQ-5JjYJnXHEShYv4/view?usp=sharing)
+- [Demo video 2 (after the usability fixes)](https://drive.google.com/file/d/1Ani2DaBT4weoTeKZtRSoc7xo_f8BV1EJ/view?usp=sharing)
