@@ -72,5 +72,5 @@ The app was tested with 1 participant outside the group (5 tasks, all completed 
 - Letter-grade boundaries (90/80/70/60) are fixed in code.
 
 ## Demo video
-- [Demo video 1],(https://drive.google.com/file/d/1Btmbqx6pWENEnsNnQ-5JjYJnXHEShYv4/view?usp=sharing)
+- [Demo video 1](https://drive.google.com/file/d/1Btmbqx6pWENEnsNnQ-5JjYJnXHEShYv4/view?usp=sharing)
 - [Demo video 2 (after the usability fixes)](https://drive.google.com/file/d/1Ani2DaBT4weoTeKZtRSoc7xo_f8BV1EJ/view?usp=sharing)
